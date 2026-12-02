@@ -17,6 +17,8 @@ modules:
     buildsystem: simple
     build-commands:
       - install -Dm755 exofactory /app/bin/exofactory
+      - install -dm755 /app/share/exofactory/exo_data
+      - install -m644 exo_data/*.exodat /app/share/exofactory/exo_data/
       - install -Dm644 ${FLATPAK_ID}.desktop /app/share/applications/${FLATPAK_ID}.desktop
       - install -Dm644 ${FLATPAK_ID}.metainfo.xml /app/share/metainfo/${FLATPAK_ID}.metainfo.xml
       - install -Dm644 icons/128.png /app/share/icons/hicolor/128x128/apps/${FLATPAK_ID}.png
@@ -25,12 +27,16 @@ modules:
       - install -Dm644 LICENCE /app/share/licenses/${FLATPAK_ID}/LICENCE
     sources:
       - type: archive
-        url: https://flathub-assets.exofactory.net/builds/exofactory-linux-x86_64-b35cff763ce3.tar.gz
-        sha256: db66614b68307d4131734efcc0e6ae84b3f289cd9fd24462648d4b71e01c8e32
+        url: https://flathub-assets.exofactory.net/builds/exofactory-linux-x86_64-7b90d32852cc.tar.gz
+        sha256: 6ca2fe656750e9349c6481aff7fdeab0b949dec2d117ab8276d7c92e19966170
         only-arches: [x86_64]
         strip-components: 0
       - type: archive
-        url: https://flathub-assets.exofactory.net/builds/exofactory-linux-aarch64-b35cff763ce3.tar.gz
-        sha256: 2868475ebadce1f65af24f219225ef1b8c588a5ea0883dc4b87130aec6cf936f
+        url: https://flathub-assets.exofactory.net/builds/exofactory-linux-aarch64-7b90d32852cc.tar.gz
+        sha256: a8147ccb27ed035a86a7c1fbdf31a77c33cf51b5435b9435c726c1cc9208459d
         only-arches: [aarch64]
+        strip-components: 0
+      - type: archive
+        url: https://flathub-assets.exofactory.net/builds/exofactory-common-assets-3607014b6fd5.tar.gz
+        sha256: 3607014b6fd5c321669915bc4d91739d52ccef7a0f7594d58995b0aa809769ea
         strip-components: 0
