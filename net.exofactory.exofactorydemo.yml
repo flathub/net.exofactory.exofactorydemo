@@ -27,16 +27,16 @@ modules:
       - install -Dm644 LICENCE /app/share/licenses/${FLATPAK_ID}/LICENCE
     sources:
       - type: archive
-        url: https://flathub-assets.exofactory.net/builds/exofactory-linux-x86_64-2699b99ed0f7-95c1ed2ffc80.tar.gz
-        sha256: 95c1ed2ffc807027b9901c0e1bde215bf31f75ac94d4695cc9d587f6ae15f902
+        url: https://flathub-assets.exofactory.net/builds/exofactory-linux-x86_64-7dd4c6d83858-ff3257e63238.tar.gz
+        sha256: ff3257e63238308c42a4b550ca65b97f1943a21a3f950128fddc6de0460343ac
         only-arches: [x86_64]
         strip-components: 0
       - type: archive
-        url: https://flathub-assets.exofactory.net/builds/exofactory-linux-aarch64-2699b99ed0f7-965c26cbf946.tar.gz
-        sha256: 965c26cbf946e45306adcb116674b21bdf8902ac05ecd2794babcb82eb4705a6
+        url: https://flathub-assets.exofactory.net/builds/exofactory-linux-aarch64-7dd4c6d83858-9a32d0d99335.tar.gz
+        sha256: 9a32d0d9933557ef68ccce6d2ac2d00b02f715ade9584082a3a5c619db52d2e1
         only-arches: [aarch64]
         strip-components: 0
       - type: archive
-        url: https://flathub-assets.exofactory.net/builds/exofactory-common-assets-a041389f3be5.tar.gz
-        sha256: a041389f3be57cc01f46187783c77225ebcd6bcc8836ecff9b56ea28c1a293c2
+        url: https://flathub-assets.exofactory.net/builds/exofactory-common-assets-3fa5ad7f8d9c.tar.gz
+        sha256: 3fa5ad7f8d9c79842f088801be14cfe20bc25deb8b18fa7d87e58d875ccdbb57
         strip-components: 0
