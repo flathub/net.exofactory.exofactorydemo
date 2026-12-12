@@ -27,13 +27,13 @@ modules:
       - install -Dm644 LICENCE /app/share/licenses/${FLATPAK_ID}/LICENCE
     sources:
       - type: archive
-        url: https://flathub-assets.exofactory.net/builds/exofactory-linux-x86_64-dd55e27e8521-2c33d8c4c716.tar.gz
-        sha256: 2c33d8c4c716fb5959a683e6f74de71f22f8788be97cb49b765ef36c9a97abe9
+        url: https://flathub-assets.exofactory.net/builds/exofactory-linux-x86_64-cc4bc0ae9a33-4daa4e579ab9.tar.gz
+        sha256: 4daa4e579ab95070c8f34aff94813d9ae06a05f13695b53ed1ca4e44cc8e82bb
         only-arches: [x86_64]
         strip-components: 0
       - type: archive
-        url: https://flathub-assets.exofactory.net/builds/exofactory-linux-aarch64-dd55e27e8521-23208fcd4105.tar.gz
-        sha256: 23208fcd41050272b633bacacf290dae3a546379d75a984f001292ab406f6a06
+        url: https://flathub-assets.exofactory.net/builds/exofactory-linux-aarch64-cc4bc0ae9a33-dd37fbf8f971.tar.gz
+        sha256: dd37fbf8f9711064f70e641d66300e540cac60ae6f57519d578fa5279f5ea67c
         only-arches: [aarch64]
         strip-components: 0
       - type: archive
